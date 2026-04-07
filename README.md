@@ -72,9 +72,6 @@ I'm currently organizing and publishing production-grade sample projects focused
 - Face Recognition API (Computer Vision)
 - AI Chat System with LLM Integration
 - Microservices Architecture Sample
-- High-performance API with caching and messaging
-
-Stay tuned — repositories will be published soon.
 
 ---
 
